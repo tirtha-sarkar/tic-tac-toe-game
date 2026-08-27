@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game-container {
+  text-align: center;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 90%;
+  width: 350px;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.cell {
+  width: 100%;
+  padding-top: 100%;
+  position: relative;
+  background: #e0e7ff;
+  border-radius: 12px;  /* Add rounded corners */
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cell.filled {
+  background: linear-gradient(135deg, #6EE7B7, #3B82F6);
+  color: white;
+}
+
+.cell-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+
+.cell-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #111827;
+}
+.cell.filled-x {
+  background: linear-gradient(135deg, #f43f5e, #f97316); /* Red to orange */
+  color: white;
+}
+
+.cell.filled-o {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4); /* Blue to teal */
+  color: white;
+}
+
+
+.status {
+  margin: 15px 0;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.reset-btn {
+  background: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background: #1e40af;
+}
