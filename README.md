@@ -6,8 +6,9 @@ This project provides a clean and user-friendly interface where two players can 
 
 ## 🌐 Live Demo
 
-🚀 **Play the Game:**
-https://purple-maren-22.tiiny.site/
+🚀 **[Play Live Demo →](https://purple-maren-22.tiiny.site/)**
+
+A lightweight, browser-based Tic Tac Toe game built with HTML, CSS, and JavaScript. No installation or additional setup required.
 
 ## 📸 Project Overview
 
